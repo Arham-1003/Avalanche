@@ -4,6 +4,8 @@ A clean, fast, **NumPy-only** deep learning library with reverse-mode automatic 
 
 Every module inside `avalanche/` imports **only** the Python standard library and `numpy` (enforced automatically by an AST check in `tests/test_autograd.py`). PyTorch is used strictly for gradient verification and benchmarking.
 
+Repository: https://github.com/Arham-1003/Project-Avalanche
+
 ---
 
 ## Table of Contents
@@ -248,7 +250,7 @@ Optimizations applied: `requires_grad` backward guards, fused `linear`, zero-all
 ## 6. Project Structure
 
 ```text
-Scale/
+Project-Avalanche/
 ├── avalanche/                 # Core NumPy-only deep learning library
 │   ├── __init__.py            # Public exports (Tensor, no_grad, functional, nn, optim)
 │   ├── tensor.py              # Autograd Tensor, no_grad, _unbroadcast, retain_graph=False
@@ -293,8 +295,8 @@ Scale/
 
 **Windows (PowerShell):**
 ```powershell
-git clone <your-repo-url>
-cd Scale
+git clone https://github.com/Arham-1003/Project-Avalanche.git
+cd Project-Avalanche
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -e ".[dev]"
@@ -302,8 +304,8 @@ pip install -e ".[dev]"
 
 **Linux / macOS (Bash):**
 ```bash
-git clone <your-repo-url>
-cd Scale
+git clone https://github.com/Arham-1003/Project-Avalanche.git
+cd Project-Avalanche
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"
