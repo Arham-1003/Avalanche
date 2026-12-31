@@ -1,0 +1,85 @@
+{
+  "cpu_count": 14,
+  "conv_vectorization": {
+    "naive_6loop_ms": 78.31500002066605,
+    "avalanche_im2col_ms": 0.18361800001002848,
+    "pytorch_conv2d_ms": 0.17282000044360757,
+    "im2col_speedup_vs_naive": 426.510472918716
+  },
+  "op_latencies": {
+    "Linear\n(128, 784\u2192256)": {
+      "avalanche_ms": 0.7024000005912967,
+      "pytorch_ms": 0.5255800002487376,
+      "ratio": 1.3364283272934219
+    },
+    "Conv2D\n(128, 16\u219232, 14\u00d714)": {
+      "avalanche_ms": 27.589269998134114,
+      "pytorch_ms": 2.823480000370182,
+      "ratio": 9.771370788713547
+    },
+    "MaxPool2D\n(128, 16, 28\u00d728)": {
+      "avalanche_ms": 24.91261333343573,
+      "pytorch_ms": 3.5413199996886155,
+      "ratio": 7.034838234225167
+    },
+    "MHSA\n(128, 16, 64, H=4)": {
+      "avalanche_ms": 8.097473332115138,
+      "pytorch_ms": 1.8026333321661998,
+      "ratio": 4.492024632865584
+    },
+    "Adam.step()\n(235k params)": {
+      "avalanche_ms": 0.39316600013989955,
+      "pytorch_ms": 0.43070599960628897,
+      "ratio": 0.9128407788591174
+    }
+  },
+  "thread_sweep": {
+    "threads": [
+      1,
+      2,
+      4,
+      8,
+      14
+    ],
+    "avalanche_ms_per_step": [
+      2.7745,
+      2.5406,
+      2.952,
+      3.8758,
+      3.8526
+    ],
+    "pytorch_ms_per_step": [
+      2.2691,
+      1.4163,
+      1.1547,
+      1.3897,
+      2.1112
+    ]
+  },
+  "end_to_end_models": {
+    "mnist_mlp": {
+      "avalanche_final_test_acc_pct": 98.0,
+      "pytorch_final_test_acc_pct": 97.88,
+      "avalanche_avg_epoch_s": 1.7441044583392795,
+      "pytorch_avg_epoch_s": 1.246650200007328,
+      "ratio": 1.3990327505895617,
+      "num_params": 235146
+    },
+    "fashion_cnn": {
+      "avalanche_final_test_acc_pct": 91.31,
+      "pytorch_final_test_acc_pct": 91.16,
+      "avalanche_avg_epoch_s": 70.530662525,
+      "pytorch_avg_epoch_s": 16.613528087499972,
+      "ratio": 4.245375344329619,
+      "num_params": 207018
+    },
+    "mnist_vit": {
+      "avalanche_final_test_acc_pct": 97.03,
+      "pytorch_final_test_acc_pct": 96.22,
+      "avalanche_avg_epoch_s": 19.643688179997845,
+      "pytorch_avg_epoch_s": 4.268635979996179,
+      "ratio": 4.6018653902681645,
+      "num_params": 71946
+    }
+  }
+}

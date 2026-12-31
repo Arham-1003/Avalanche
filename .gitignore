@@ -1,0 +1,44 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.whl
+
+# Testing & Tool Caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Downloaded Raw Datasets (auto-downloaded by experiment scripts)
+data/
+
+# Heavy Binary Model Weights (PNG curves & JSON metrics remain tracked)
+results/*.npz
+results/*.pt
+results/*.pth
+
+# External Reference PDF
+Winter Capstone Project'26.pdf
+
+# Personal Recording Script
+VIDEO_TRANSCRIPT.md
+VIDEO_TRANSCRIPT.html
+
+# Editor & OS Junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.swp
